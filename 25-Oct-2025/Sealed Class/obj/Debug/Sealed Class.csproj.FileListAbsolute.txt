@@ -1,0 +1,8 @@
+C:\Users\DELL\source\repos\25-Oct-2025\Sealed Class\bin\Debug\Sealed Class.exe.config
+C:\Users\DELL\source\repos\25-Oct-2025\Sealed Class\bin\Debug\Sealed Class.exe
+C:\Users\DELL\source\repos\25-Oct-2025\Sealed Class\bin\Debug\Sealed Class.pdb
+C:\Users\DELL\source\repos\25-Oct-2025\Sealed Class\obj\Debug\Sealed Class.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\25-Oct-2025\Sealed Class\obj\Debug\Sealed Class.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\25-Oct-2025\Sealed Class\obj\Debug\Sealed Class.exe
+C:\Users\DELL\source\repos\25-Oct-2025\Sealed Class\obj\Debug\Sealed Class.pdb
+C:\Users\DELL\source\repos\25-Oct-2025\Sealed Class\obj\Debug\Sealed Class.exe.config

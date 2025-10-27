@@ -1,0 +1,8 @@
+C:\Users\DELL\source\repos\25-Oct-2025\Virtual & Overriding\bin\Debug\Virtual & Overriding.exe.config
+C:\Users\DELL\source\repos\25-Oct-2025\Virtual & Overriding\bin\Debug\Virtual & Overriding.exe
+C:\Users\DELL\source\repos\25-Oct-2025\Virtual & Overriding\bin\Debug\Virtual & Overriding.pdb
+C:\Users\DELL\source\repos\25-Oct-2025\Virtual & Overriding\obj\Debug\Virtual & Overriding.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\25-Oct-2025\Virtual & Overriding\obj\Debug\Virtual & Overriding.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\25-Oct-2025\Virtual & Overriding\obj\Debug\Virtual & Overriding.exe
+C:\Users\DELL\source\repos\25-Oct-2025\Virtual & Overriding\obj\Debug\Virtual & Overriding.pdb
+C:\Users\DELL\source\repos\25-Oct-2025\Virtual & Overriding\obj\Debug\Virtual & Overriding.exe.config
